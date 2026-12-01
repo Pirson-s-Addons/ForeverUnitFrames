@@ -1,0 +1,327 @@
+{
+ "metal/borde": {
+  "size": [
+   512,
+   512
+  ],
+  "content": [
+   0,
+   0,
+   512,
+   511
+  ]
+ },
+ "metal/aro_retrato": {
+  "size": [
+   256,
+   256
+  ],
+  "content": [
+   0,
+   0,
+   256,
+   255
+  ],
+  "hole": 0.719
+ },
+ "metal/medalla_nivel": {
+  "size": [
+   128,
+   128
+  ],
+  "content": [
+   0,
+   0,
+   127,
+   128
+  ],
+  "hole": 0.688
+ },
+ "metal/barra_ranura": {
+  "size": [
+   512,
+   128
+  ],
+  "content": [
+   42,
+   0,
+   427,
+   128
+  ]
+ },
+ "metal/barra_relleno": {
+  "size": [
+   256,
+   64
+  ],
+  "seam": 0
+ },
+ "elite/borde": {
+  "size": [
+   512,
+   512
+  ],
+  "content": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ "elite/aro_retrato": {
+  "size": [
+   256,
+   256
+  ],
+  "content": [
+   0,
+   0,
+   255,
+   256
+  ],
+  "hole": 0.559
+ },
+ "elite/barra_ranura": {
+  "size": [
+   512,
+   128
+  ],
+  "content": [
+   0,
+   8,
+   512,
+   111
+  ]
+ },
+ "elite/barra_relleno": {
+  "size": [
+   256,
+   64
+  ],
+  "seam": 6
+ },
+ "piedra/borde": {
+  "size": [
+   512,
+   512
+  ],
+  "content": [
+   0,
+   0,
+   512,
+   511
+  ]
+ },
+ "piedra/aro_retrato": {
+  "size": [
+   256,
+   256
+  ],
+  "content": [
+   0,
+   0,
+   255,
+   256
+  ],
+  "hole": 0.516
+ },
+ "piedra/medalla_nivel": {
+  "size": [
+   128,
+   128
+  ],
+  "content": [
+   0,
+   0,
+   128,
+   128
+  ],
+  "hole": 0.578
+ },
+ "piedra/barra_ranura": {
+  "size": [
+   512,
+   128
+  ],
+  "content": [
+   66,
+   0,
+   380,
+   128
+  ]
+ },
+ "piedra/barra_relleno": {
+  "size": [
+   256,
+   64
+  ],
+  "seam": 5
+ },
+ "bosque/borde": {
+  "size": [
+   512,
+   512
+  ],
+  "content": [
+   1,
+   0,
+   510,
+   512
+  ]
+ },
+ "bosque/aro_retrato": {
+  "size": [
+   256,
+   256
+  ],
+  "content": [
+   0,
+   1,
+   256,
+   253
+  ],
+  "hole": 0.539
+ },
+ "bosque/medalla_nivel": {
+  "size": [
+   128,
+   128
+  ],
+  "content": [
+   0,
+   2,
+   128,
+   123
+  ],
+  "hole": 0.57
+ },
+ "bosque/barra_ranura": {
+  "size": [
+   512,
+   128
+  ],
+  "content": [
+   0,
+   8,
+   512,
+   111
+  ]
+ },
+ "bosque/barra_relleno": {
+  "size": [
+   256,
+   64
+  ],
+  "seam": 1
+ },
+ "lava/borde": {
+  "size": [
+   512,
+   512
+  ],
+  "content": [
+   0,
+   0,
+   511,
+   512
+  ]
+ },
+ "lava/aro_retrato": {
+  "size": [
+   256,
+   256
+  ],
+  "content": [
+   0,
+   0,
+   256,
+   256
+  ],
+  "hole": 0.672
+ },
+ "lava/medalla_nivel": {
+  "size": [
+   128,
+   128
+  ],
+  "content": [
+   0,
+   0,
+   128,
+   128
+  ],
+  "hole": 0.578
+ },
+ "lava/barra_ranura": {
+  "size": [
+   512,
+   128
+  ],
+  "content": [
+   45,
+   0,
+   422,
+   128
+  ]
+ },
+ "lava/barra_relleno": {
+  "size": [
+   256,
+   64
+  ],
+  "seam": 9
+ },
+ "elite/dragon": {
+  "size": [
+   256,
+   256
+  ],
+  "content": [
+   52,
+   0,
+   152,
+   256
+  ]
+ },
+ "logo": {
+  "size": [
+   256,
+   256
+  ],
+  "content": [
+   0,
+   0,
+   256,
+   256
+  ]
+ },
+ "cristal/brillo": {
+  "size": [
+   256,
+   256
+  ],
+  "blend": "ADD"
+ },
+ "piedra/runas_brillo": {
+  "size": [
+   256,
+   256
+  ],
+  "blend": "ADD"
+ },
+ "bosque/luciernagas_brillo": {
+  "size": [
+   256,
+   256
+  ],
+  "blend": "ADD"
+ },
+ "lava/grietas_brillo": {
+  "size": [
+   512,
+   128
+  ],
+  "seam": 5,
+  "blend": "ADD"
+ }
+}

@@ -1,0 +1,60 @@
+local ADDON_NAME, ns = ...
+
+-- ==========================================
+-- IDIOMA POR DEFECTO (enUS / enGB)
+-- ==========================================
+-- Este fichero define TODAS las claves. Los demas Locales/<idioma>.lua se cargan
+-- despues y sobrescriben las suyas; lo que falte se queda en ingles.
+
+local L = ns.L or {}
+ns.L = L
+
+L["OPTIONS_TITLE"] = "Forever Unit Frames Options"
+L["GENERAL"] = "General"
+L["VERSION"] = "Version:"
+L["AUTHOR"] = "Author:"
+L["LINKS"] = "Links"
+L["COMMANDS"] = "Commands"
+L["SELECT"] = "Select"
+L["SELECT_TOOLTIP"] = "Selects the whole link so you can copy it with Ctrl+C. WoW does not let addons write to the clipboard, so the last step is yours."
+L["ABOUT_DESC"] = "Build your own player and target frames piece by piece: portrait, name, level, health and power, placed wherever you want, in modern, classic, retro or themed materials."
+L["CMD_EDIT"] = "Opens or closes edit mode."
+L["CMD_OPEN"] = "Opens the options panel."
+L["EDIT_HEADER"] = "Edit mode"
+L["EDIT_DESC"] = "Everything about the look of the frames is done in edit mode, right on the screen. It only works out of combat."
+L["OPEN_EDIT"] = "Open edit mode"
+L["HIDE_BLIZZARD"] = "Hide Blizzard's player and target frames"
+L["HIDE_BLIZZARD_TOOLTIP"] = "Takes effect after /reload."
+L["NO_COMBAT"] = "edit mode is not available in combat."
+L["DONE"] = "Done"
+L["GRID"] = "Grid: %d px"
+L["RESET_FRAME"] = "Reset frame"
+L["EDIT_HELP"] = "Click: select · Drag: move · Arrows: 1 px (Shift 10) · Wheel: size (Shift: height) · Right click: material"
+L["UNIT_PLAYER"] = "Player"
+L["UNIT_TARGET"] = "Target"
+L["ADD_COMPONENT"] = "Add here"
+L["COMP_PORTRAIT"] = "Portrait"
+L["COMP_NAME"] = "Name"
+L["COMP_LEVEL"] = "Level"
+L["COMP_HEALTH"] = "Health bar"
+L["COMP_POWER"] = "Power bar"
+L["ZONE_INSIDE"] = "Add inside the frame"
+L["ZONE_TOP"] = "Add above"
+L["ZONE_BOTTOM"] = "Add below"
+L["ZONE_LEFT"] = "Add to the left"
+L["ZONE_RIGHT"] = "Add to the right"
+L["MATERIAL"] = "Material"
+L["MATERIAL_PLANO"] = "Flat"
+L["MATERIAL_METAL"] = "Metal"
+L["MATERIAL_ELITE"] = "Elite"
+L["MATERIAL_PIEDRA"] = "Stone"
+L["MATERIAL_BOSQUE"] = "Forest"
+L["MATERIAL_LAVA"] = "Lava"
+L["PORTRAIT"] = "Portrait"
+L["PORTRAIT_2D"] = "Round (2D)"
+L["PORTRAIT_3D"] = "3D model"
+L["TEMPLATE"] = "Start from a template"
+L["TEMPLATE_MODERNO"] = "Modern"
+L["TEMPLATE_CLASICO"] = "Classic"
+L["TEMPLATE_RETRO"] = "Retro"
+L["TEMPLATE_TEMATICO"] = "Themed (stone)"

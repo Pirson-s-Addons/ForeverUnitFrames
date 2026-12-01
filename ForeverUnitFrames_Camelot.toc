@@ -1,0 +1,75 @@
+## Interface: 16001
+## Version: 0.1.0
+## Author: Pirson
+## IconTexture: Interface\AddOns\ForeverUnitFrames\media\logo
+## Title: |cffd597ffForever Unit Frames|r
+
+# https://warcraft.wiki.gg/wiki/Addon_Categories
+## Category: Unit Frames
+## Category-deDE: Einheitenfenster
+## Category-esES: Marcos de unidad
+## Category-esMX: Marcos de unidad
+## Category-frFR: Cadres d'unité
+## Category-itIT: Riquadri delle unità
+## Category-koKR: 개체 창
+## Category-ptBR: Quadros de unidade
+## Category-ruRU: Рамки юнитов
+## Category-zhCN: 单位框体
+## Category-zhTW: 單位框架
+## Category-plPL: Ramki jednostek
+## Category-svSE: Enhetsramar
+## Category-noNO: Enhetsrammer
+## Category-csCZ: Rámečky jednotek
+## Category-nlNL: Eenheidsframes
+## Category-roRO: Cadre de unitate
+## Category-huHU: Egységkeretek
+## Category-elGR: Πλαίσια μονάδων
+## Category-ukUA: Рамки юнітів
+## Category-daDK: Enhedsrammer
+## Category-fiFI: Yksikkökehykset
+## Category-skSK: Rámčeky jednotiek
+## Category-bgBG: Рамки на единици
+## Category-hrHR: Okviri jedinica
+## Category-srRS: Okviri jedinica
+## Category-slSI: Okvirji enot
+## Category-ltLT: Vienetų rėmeliai
+## Category-lvLV: Vienību rāmji
+## Category-etEE: Üksuste raamid
+## Category-idID: Bingkai unit
+## Category-msMY: Bingkai unit
+## Category-faIR: قاب‌های واحد
+## Category-heIL: מסגרות יחידה
+## Category-bnBD: ইউনিট ফ্রেম
+## Category-urPK: یونٹ فریمز
+## Category-taIN: அலகு சட்டங்கள்
+## Category-teIN: యూనిట్ ఫ్రేమ్‌లు
+## Category-trTR: Birim çerçeveleri
+## Category-jaJP: ユニットフレーム
+## Category-arSA: إطارات الوحدات
+## Category-hiIN: यूनिट फ़्रेम
+## Category-thTH: กรอบยูนิต
+## Category-viVN: Khung đơn vị
+
+## Notes: |cFF33CCFFBuild your own player and target frames piece by piece, with an on-screen edit mode and modern, classic, retro or themed materials.|r
+## Notes-esES: |cFF33CCFFMonta tus marcos de jugador y objetivo pieza a pieza, con modo edición en pantalla y materiales modernos, clásicos, retro o temáticos.|r
+## Notes-esMX: |cFF33CCFFMonta tus marcos de jugador y objetivo pieza a pieza, con modo edición en pantalla y materiales modernos, clásicos, retro o temáticos.|r
+
+## SavedVariables: ForeverUnitFramesDB
+## X-License: MIT
+## X-Copyright: Copyright (c) 2026 Pirson
+## X-Website: https://github.com/Pirson-s-Addons/ForeverUnitFrames
+## X-Localizations: enUS, esES, esMX
+## AddonCompartmentFunc: ForeverUnitFrames_OnAddonCompartmentClick
+
+# Solo WoW Forever: el sufijo _Camelot es el game type que busca ese cliente. El .toc
+# generico (identico) es para que la app de CurseForge detecte el addon.
+
+Locales/enUS.lua
+Locales/esES.lua
+Core/Init.lua
+Core/Layout.lua
+Core/Components.lua
+Core/UnitFrames.lua
+Edit/EditMode.lua
+UI/About.lua
+UI/Options.lua
